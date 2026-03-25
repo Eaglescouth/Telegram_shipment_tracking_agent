@@ -1,0 +1,16 @@
+# Environments
+venv/
+
+# Secrets & Credentials
+.env
+credentials.json
+token.json
+
+# Python cache
+__pycache__/
+*.pyc
+
+
+processed_ids.json
+automation.log
+
